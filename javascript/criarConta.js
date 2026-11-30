@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const form = document.querySelector('.form-cadastro');
+    const inputNome = document.getElementById('nome'); // Verifique se o ID no HTML é 'nome'
     const inputNascimento = document.getElementById('nascimento');
     const inputCpf = document.getElementById('cpf');
     const inputSenha = document.getElementById('senha');
@@ -57,9 +58,9 @@ document.addEventListener('DOMContentLoaded', () => {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
 
-            if (inputNome.value.length < 6) {
+            if (inputNome && inputNome.value.trim().length < 6) {
                 alert('Por favor, preencha seu nome completo. (Mínimo 6 caracteres)');
-                inputNascimento.focus();
+                inputNome.focus();
                 return;
             }
 
