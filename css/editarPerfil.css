@@ -515,14 +515,17 @@ header {
 .buttonHero { /*botão "pessoas do plano"*/
     display: flex;
     align-items: center;
-    gap: 6px;
-    padding: 10px 24px;
+    gap: 10px;
+    padding: 15px 30px;
     border: 1px solid #d1d1cc;
     border-radius: 5px;
     background-color: #fdfcf8;
     color: #3a443c;
     text-decoration: none;
-    font-size: 13px;
+    font-size: 2rem;
+    font-weight: lighter;
+    letter-spacing: 2px;
+
 
     transition: background-color 0.2s;
 }
@@ -532,7 +535,7 @@ header {
 }
 
 .buttonHero .material-symbols-outlined {
-    font-size: 16px;
+    font-size: 2rem;
 }
 
 

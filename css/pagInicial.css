@@ -294,8 +294,15 @@ header {
     padding: 0 28px 28px 28px;
     display: flex;
     flex-direction: column;
+
+    transition: ease-in-out 0.2s;
   }
   
+  .card-plano:hover {
+    background-color: #e6ebe5;
+    border-color: #5b6d62;
+  }
+
   .card-plano.destaque {
     background-color: #e6ebe5;
     border-color: #5b6d62;
@@ -446,139 +453,181 @@ header {
 /* ==== RODAPÉ ==== */
 
 /* Seleciona a tag principal do rodapé */
-.footer-santa-maria {
-    background-color: #21372e;
-    color: #e6eae7;
-    padding: 55px 20px 35px;
-    box-sizing: border-box;
+.footerSantaMaria {
+  background-color: #21372e;
+  color: #e6eae7;
+  padding: 55px 20px 35px;
+  box-sizing: border-box;
 }
 
 /* O asterisco (*) seleciona TODOS os elementos que estão dentro do rodapé */
-.footer-santa-maria * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+.footerSantaMaria * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 /* Container que segura e centraliza o conteúdo para não ficar colado nas pontas em telas muito grandes */
-.footer-santa-maria .footer-container {
-    max-width: 1140px;
-    margin: 0 auto;
+.footerSantaMaria .footerContainer {
+  max-width: 1140px;
+  margin: 0 auto;
 }
 
 /* Bloco superior onde ficam as colunas (Marca, Contatos, Menu e Unidades) */
-.footer-santa-maria .footer-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 32px;
-    flex-wrap: wrap;
-    padding-bottom: 35px;
+.footerSantaMaria .footerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding-bottom: 35px;
 }
 
 /* Coluna Marca */
-.footer-santa-maria .col-marca {
-    flex: 1.4;
-    min-width: 210px;
+.footerSantaMaria .colMarca {
+  flex: 1.4;
+  min-width: 210px;
 }
 
 /* Seleciona o título principal da marca ("Santa Maria") */
-.footer-santa-maria .footer-logo {
-    src: url('../fonts/CormorantGaramond-VariableFont_wght.ttf') format('truetype');
-    font-size: 32px;
-    font-weight: 400;
-    color: #ffffff;
-    margin-bottom: 10px;
+.footerSantaMaria .footerLogo {
+  font-family: 'titulo', serif; /*src só funciona dentro do @font-face, aqui é font-family*/
+  font-size: 32px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 10px;
 }
 
 /* Seleciona o texto do slogan ("Cuidar é estar presente.") */
-.footer-santa-maria .footer-slogan {
-    font-size: 14px;
-    color: #cfd6d2;
+.footerSantaMaria .footerSlogan {
+  font-size: 14px;
+  color: #cfd6d2;
 }
 
 /* Títulos das Colunas */
-.footer-santa-maria .footer-col h3 {
-    src: url('../fonts/Inter.ttf') format('truetype');
-    font-size: 17px;
-    font-weight: 400;
-    color: #ffffff;
-    margin-bottom: 16px;
-    font: 'titulo';
+.footerSantaMaria .footerCol h3 {
+  font-family: 'titulo', serif;
+  font-size: 17px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 16px;
 }
 
 /* Coluna Contatos */
-.footer-santa-maria .col-contatos {
-    flex: 1;
-    min-width: 150px;
-    font-family: 'titulo';
+.footerSantaMaria .colContatos {
+  flex: 1;
+  min-width: 150px;
 }
 
-/* Seleciona o texto do slogan ("Cuidar é estar presente.") */
 /* Seleciona as listas não ordenadas (<ul>) dentro das colunas de Contatos e Menu */
-.footer-santa-maria .col-contatos ul,
-.footer-santa-maria .col-menu ul {
-    list-style: none;
+.footerSantaMaria .colContatos ul,
+.footerSantaMaria .colMenu ul {
+  list-style: none;
 }
 
 /* Seleciona cada item da lista (<li>) dentro da coluna de Contatos */
-.footer-santa-maria .col-contatos li {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 12px;
+.footerSantaMaria .colContatos li {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
 }
 
 /* Seleciona os rótulos menores dos contatos (ex: "Atendimento", "Assistência") */
-.footer-santa-maria .contato-label {
-    font-size: 10px;
-    color: #aeb8b3;
-    margin-bottom: 2px;
+.footerSantaMaria .contatoLabel {
+  font-size: 10px;
+  color: #aeb8b3;
+  margin-bottom: 2px;
 }
 
 /* Seleciona os valores/números dos contatos */
-.footer-santa-maria .contato-valor {
-    font-size: 13px;
-    color: #e6eae7;
+.footerSantaMaria .contatoValor {
+  font-size: 13px;
+  color: #e6eae7;
 }
 
 /* Coluna Menu */
-.footer-santa-maria .col-menu {
-    flex: 1;
-    min-width: 140px;
+.footerSantaMaria .colMenu {
+  flex: 1;
+  min-width: 140px;
 }
 
 /* Seleciona cada item da lista (<li>) dentro da coluna de Menu */
-.footer-santa-maria .col-menu li {
-    margin-bottom: 12px;
+.footerSantaMaria .colMenu li {
+  margin-bottom: 12px;
 }
 
 /* Seleciona os links (<a>) dentro da coluna de Menu */
-.footer-santa-maria .col-menu a {
-    color: #dce2df;
-    text-decoration: none;
+.footerSantaMaria .colMenu a {
+  color: #dce2df;
+  text-decoration: none;
 }
 
+/* Coluna Unidades */
+.footerSantaMaria .colUnidades {
+  flex: 1.2;
+  min-width: 200px;
+}
+
+/* Caixinha do mapa ilustrativo (as 3 divs de dentro ficam posicionadas em cima dela) */
+.footerSantaMaria .mapaIlustrativo {
+  position: relative;
+  width: 200px;
+  height: 90px;
+  background-color: #2d4a3e;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Quadrado verde que representa uma área verde/parque */
+.footerSantaMaria .mapaAreaVerde {
+  position: absolute;
+  inset: 0 55% 40% 0;
+  background-color: #3a5c4d;
+}
+
+/* Linha clara que representa a rua principal */
+.footerSantaMaria .mapaRuaPrincipal {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 6px;
+  background-color: #e6eae7;
+  transform: rotate(-12deg);
+}
+
+/* Bolinha amarela que marca a unidade */
+.footerSantaMaria .mapaPin {
+  position: absolute;
+  left: 60%;
+  top: 30%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #e0b34a;
+}
 
 /* Seleciona o texto "Mapa ilustrativo" abaixo do mapa */
-.footer-santa-maria .mapa-legenda {
-    display: block;
-    font-size: 10px;
-    color: #aeb8b3;
-    margin-top: 6px;
+.footerSantaMaria .mapaLegenda {
+  display: block;
+  font-size: 10px;
+  color: #aeb8b3;
+  margin-top: 6px;
 }
 
 /* Linha e Créditos */
-.footer-santa-maria .footer-linha {
-    border: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.18);
-    margin-bottom: 20px;
+.footerSantaMaria .footerLinha {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  margin-bottom: 20px;
 }
 
 /* Seleciona o parágrafo de créditos na parte inferior ("desenvolvido por...") */
-.footer-santa-maria .footer-bottom p {
-    font-size: 11px;
-    color: #b8c2bd;
+.footerSantaMaria .footerBottom p {
+  font-size: 11px;
+  color: #b8c2bd;
 }
+
 
 /* == QUEM SOMOS E UNIDADES */
 
